@@ -1,0 +1,1 @@
+İnsan modelleri ve hareketler: Microsoft Rocketbox (MIT, LISANS-rocketbox.txt). Eller: WebXR Input Profiles generic-hand (MIT).

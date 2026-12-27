@@ -1,0 +1,1 @@
+{ "name": "underthaw", "version": "0.1.0", "private": true, "type": "module", "scripts": { "build": "node yap.mjs" }, "devDependencies": { "rolldown": "1.6.0", "three": "0.188.0" } }
